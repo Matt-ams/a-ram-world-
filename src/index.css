@@ -19,3 +19,40 @@
 @media(max-width:700px){.prelude-card{padding:7vw}.prelude-card strong{font-size:29vw}.prelude-card-2 span{font-size:72vw}.prelude-card-3{align-items:flex-start;justify-content:center}.prelude-card-3 strong{font-size:34vw;transform:rotate(-90deg);white-space:nowrap}.prelude-card-3 span{position:absolute;right:7vw;bottom:8vh}.prelude-card-4 strong{font-size:42vw;line-height:.55}.prelude-card-4 strong i{margin-left:20vw}.prelude-card-5 strong{font-size:38vw}.prelude-card-6 strong{font-size:35vw}.prelude-card-6 strong i{margin-left:10vw}.prelude-card-7 strong{font-size:31vw}.prelude-card-8 strong{font-size:35vw}.prelude-skip{right:4vw;top:2vh}.meta-top{left:6vw;right:6vw;top:3vh}.meta-side{display:none}.portal-grid{background-size:25vw 25vw}.portal-status{left:6vw;top:13vh}.portal-wordmark{justify-content:flex-start;padding-left:3vw;font-size:34vw;letter-spacing:-.11em}.portal-ghost{font-size:62vw;transform:translate(-50%,-50%) rotate(-90deg) scaleY(2)}.portal-statement{left:6vw;bottom:20vh;font-size:37px}.portal-enter{right:6vw;bottom:5vh;width:112px;height:112px}.portal-count{display:none}.nav{padding:18px 5vw;grid-template-columns:1fr 1fr}.nav-center{display:none}.navlinks{gap:14px;font-size:7px}.navlinks a:nth-child(2){display:none}.hero{height:100svh}.hero-field{width:92vmin;height:92vmin;left:62%;top:43%}.orbit-a{width:115vmin;height:47vmin}.orbit-b{width:135vmin;height:58vmin}.hero-copy{padding:0 5vw}.hero h1{font-size:36vw;margin:1vh 0 7vh}.manifesto{font-size:31px}.hero-vertical{display:none}.scroll-cue{left:5vw;right:auto;bottom:8vh}.release-panel{min-height:105svh;padding:13vh 6vw 8vh}.release-number{font-size:100vw;right:-12vw;top:10vh}.release-meta{grid-template-columns:1fr 1fr}.release-meta span:nth-child(2){display:none}.release-main{margin-top:15vh}.release-main h2{font-size:29vw;line-height:.62;margin:3vh 0 7vh}.release-main h2 i{margin-left:12vw}.release-quote{right:6vw;bottom:7vh;font-size:18px}.actions{flex-direction:column;align-items:flex-start;gap:18px}.intermission{min-height:92svh;padding:7vh 5vw}.intermission-big{font-size:25vw;line-height:.63}.archive{min-height:120svh;padding:8vh 6vw 10vh}.archive-index span:last-child{display:none}.archive-title{font-size:37vw;margin-top:15vh}.archive-title .me{padding-right:2vw}.archive-thesis{margin:10vh 0 8vh 28vw;font-size:34px}.archive ol{margin-left:0;margin-top:10vh}.archive-seal{position:relative;left:auto;bottom:auto;margin-top:10vh;width:135px;height:135px}.archive-seal b{font-size:48px}.world{height:100svh}.world-copy{width:100%;padding:0 4vw;overflow:hidden}.world-copy h2{font-size:clamp(58px,20vw,92px);letter-spacing:-.09em;white-space:nowrap}.world-bottom{flex-direction:column;gap:8px}.world-bottom span:last-child{text-align:right}.fragments{min-height:90svh;padding:9vh 6vw}.fragments blockquote{font-size:20vw;line-height:.74}.fragments blockquote em{margin-left:5vw}.socials a{padding:17px 0}footer{flex-direction:column;gap:10px;padding:25px 5vw}footer span:last-child{display:none}}
 
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.001ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important}}
+
+/* SPECTRAL / release era */
+.spectral-hero{background:#0b0809;color:#eee;height:auto;min-height:100svh;padding:110px 6vw 85px;isolation:isolate}
+.spectral-hero .hero-field{background:radial-gradient(circle at 42% 40%,#4a1b1b 0,#1b1012 35%,#080607 72%);box-shadow:0 0 100px rgba(134,35,40,.16);opacity:.8}
+.spectral-hero .hero-orbit{border-color:rgba(255,230,220,.1)}
+.spectral-hero .hero-ticker{border-color:#382728;color:#a49a94}
+.spectral-hero-layout{position:relative;z-index:3;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);align-items:center;gap:4vw;width:100%}
+.spectral-hero-copy{min-width:0}
+.spectral-hero h1{font-size:clamp(50px,8.5vw,150px);font-weight:400;line-height:.86;letter-spacing:-.07em;margin:4vh 0 5vh;mix-blend-mode:normal;color:#f1e8df;white-space:nowrap}
+.spectral-hero .manifesto{line-height:1.04}.spectral-hero .manifesto i{color:#b6a49c}
+.spectral-status,.spectral-note{font-size:10px;line-height:1.6;letter-spacing:.13em;color:#b9a7a0;margin-top:30px}
+.spectral-art{position:relative;aspect-ratio:1;overflow:hidden;border:1px solid #493234;background:radial-gradient(ellipse at 50% 70%,#4b1319 0,#170d11 45%,#080607 80%);box-shadow:0 20px 70px #0008}
+.spectral-art-fallback{position:absolute;inset:0;display:grid;place-content:center;text-align:center;font-family:'Cormorant Garamond',serif;font-size:clamp(30px,5.4vw,85px);letter-spacing:-.05em;color:#e5d7cf}
+.spectral-art-fallback span{display:block;font-size:12px;margin:12px auto;color:#eadbd2}
+.spectral-art img{width:100%;height:100%;object-fit:contain;display:block;position:relative;opacity:0}
+.spectral-art.art-loaded img{opacity:1}.spectral-art img[hidden]{display:none}
+.spectral-art.art-loaded .spectral-art-fallback{display:none}
+.spectral-actions{display:flex;flex-wrap:wrap;gap:12px 24px;margin-top:28px}
+.spectral-actions a{display:inline-flex;align-items:center;min-height:44px;padding:12px 18px;border:1px solid #74605e;font-size:10px;letter-spacing:.12em;color:#f5e9e3;transition:background .2s,color .2s}
+.spectral-actions a:hover,.spectral-actions a:focus-visible{background:#f5e9e3;color:#170b0d}
+.spectral-release,.spectral-film{position:relative;padding:110px 8vw;background:#100b0c;color:#eee;scroll-margin-top:60px}
+.spectral-film{background:#080708}
+.spectral-release-meta{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;color:#b1a09a;font-size:9px;letter-spacing:.16em;margin-bottom:60px}
+.spectral-release h2,.spectral-film h2{font-family:'Cormorant Garamond',serif;font-weight:400;font-size:clamp(48px,12vw,180px);letter-spacing:-.065em;line-height:.9;margin:18px 0 30px}
+.spectral-film h2{font-size:clamp(45px,9vw,140px)}
+.spectral-tracks{list-style:none;padding:0;margin:45px 0;border-top:1px solid #3c3030;max-width:900px}
+.spectral-tracks li{display:flex;gap:20px;align-items:center;border-bottom:1px solid #3c3030;padding:20px 0}
+.spectral-tracks li span{color:#9e8a82;font-size:10px}.spectral-tracks strong{font-weight:400;font-size:clamp(13px,2vw,20px)}
+.spectral-tracks a{margin-left:auto;font-size:9px;color:#d4a9a2;text-align:right}.spectral-tracks .track-duration{margin-left:auto;white-space:nowrap}.spectral-tracks a+.track-duration{margin-left:0}
+.spectral-film-frame{width:100%;max-width:1050px;aspect-ratio:16/9;background:#080607;border:1px solid #4a2b2d;overflow:hidden}
+.spectral-film-frame iframe{display:block;width:100%;height:100%;border:0}
+.spectral-film-play{width:100%;height:100%;background:radial-gradient(ellipse at center,#681519 0,#290c10 38%,#0a0809 78%);border:0;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:18px;color:#f9eae6;cursor:pointer;font-size:11px;letter-spacing:.18em}
+.spectral-film-play:hover,.spectral-film-play:focus-visible{background:radial-gradient(ellipse at center,#8d2027 0,#360e14 40%,#0a0809 78%)}
+.spectral-film-play small{font-size:8px;letter-spacing:.13em;color:#e2b9b4}
+.spectral-play-icon{border:1px solid #e6b9b5;border-radius:50%;width:65px;height:65px;display:grid;place-items:center;font-size:20px;padding-left:4px}
+.spectral-hero a:focus-visible,.spectral-release a:focus-visible,.spectral-film a:focus-visible,.spectral-film-play:focus-visible{outline:2px solid #f3ded6;outline-offset:4px}
+@media(max-width:700px){.spectral-hero{padding:90px 6vw 65px}.spectral-hero-layout{grid-template-columns:1fr;gap:28px}.spectral-hero h1{font-size:16vw;margin:22px 0}.spectral-hero .manifesto{font-size:30px}.spectral-art{max-width:460px;width:100%;justify-self:center}.spectral-art-fallback{font-size:13vw}.spectral-release,.spectral-film{padding:76px 6vw}.spectral-release-meta{margin-bottom:35px}.spectral-release h2{font-size:17vw}.spectral-film h2{font-size:13vw}.spectral-tracks li{gap:10px}.spectral-tracks a{font-size:8px}.spectral-actions{gap:12px}.spectral-film-play{gap:10px}.spectral-play-icon{width:44px;height:44px;font-size:15px}.spectral-film-play small{font-size:7px}.navlinks a:nth-child(2){display:block}}
