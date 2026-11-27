@@ -1,72 +1,53 @@
 [
   {
-    "name": "Experience the A$RAM cinematic prelude and enter the world",
+    "name": "Immediate SPECTRAL entrance",
     "sanity": true,
     "viewport": "mobile",
-    "covers": [
-      "automatic cinematic prelude",
-      "prelude skip control",
-      "monumental portal",
-      "explicit ENTER transition",
-      "artist world reveal"
-    ],
-    "description": "Verifies a mobile visitor receives the cinematic sequence, reaches the portal, and can enter the artist world without horizontal overflow.",
     "steps": [
-      "Open A$RAM World on mobile",
-      "Observe the automatic era/title sequence or use SKIP",
-      "At the A$RAM portal select ENTER",
-      "Scroll through the page"
+      "Open the site",
+      "Verify the cover or fallback, heading, release status and listen/watch links without waiting",
+      "Follow the LISTEN NOW link"
     ],
-    "expected": "The prelude resolves into the portal, ENTER reveals the site, and the page remains contained within the mobile viewport."
+    "expected": "The landing page is immediately usable and navigation reaches the record."
   },
   {
-    "name": "SPECTRAL release and preserved archive",
+    "name": "Record and official film",
     "viewport": "desktop",
-    "covers": [
-      "SPECTRAL current release",
-      "three exact track names",
-      "official film",
-      "preserved archive"
-    ],
-    "description": "Verify that SPECTRAL is featured before the former release sections.",
     "steps": [
-      "Enter the world",
-      "Verify SPECTRAL OUT NOW and the tracklist SPECTRUM I, SPECTRUM II, SPECTRUM III",
-      "Open the film section and use PLAY THE FILM or WATCH ON YOUTUBE",
-      "Continue to the archives and verify Danse final., OLD ME with six exact titles and PILLS"
+      "Verify all three track names and listening links",
+      "Open FILM",
+      "Select PLAY THE FILM",
+      "Check the YouTube fallback link"
     ],
-    "expected": "The current release and film precede the unchanged older project tracklists."
+    "expected": "The film loads on interaction and the direct video link remains accessible."
   },
   {
-    "name": "Keep SPECTRAL contained on mobile",
+    "name": "Responsive artwork and navigation",
     "viewport": "mobile",
-    "covers": [
-      "responsive typography",
-      "artwork fallback",
-      "video aspect ratio"
-    ],
-    "description": "Verify the release artwork and film fit the mobile viewport.",
     "steps": [
-      "Enter on mobile",
-      "Check the SPECTRAL hero, listening links and tracklist",
-      "Open the official film section"
+      "Check at 320px and 390px widths",
+      "Navigate MUSIC, FILM and ARCHIVE",
+      "Check cover, tracklist and video"
     ],
-    "expected": "The hero title, cover or fallback, links and video fit without horizontal overflow."
+    "expected": "No horizontal overflow; all controls remain accessible."
   },
   {
-    "name": "Reach official A$RAM destinations",
-    "viewport": "mobile",
-    "covers": [
-      "official social links",
-      "official music links",
-      "mobile link navigation"
-    ],
-    "description": "Verifies visitors can reach the official A$RAM platforms.",
+    "name": "Preserved archive",
+    "viewport": "desktop",
     "steps": [
-      "Enter the site",
-      "Scroll to the final A$RAM section",
-      "Use the Instagram, Spotify, Apple Music, and YouTube links"
+      "Open ARCHIVE",
+      "Check Danse final., OLD ME with six tracks, and PILLS with two tracks",
+      "Reach all artist social links"
     ],
-    "expected": "All four official destinations are presented as usable outbound links."
+    "expected": "Older work remains accessible and all four external artist destinations are retained."
+  },
+  {
+    "name": "Reduced motion",
+    "viewport": "mobile",
+    "steps": [
+      "Enable reduced motion",
+      "Open the website"
+    ],
+    "expected": "No motion is needed to access the content."
   }
 ]
